@@ -412,6 +412,10 @@ DOMAIN-SUFFIX,elenet.me
 # 粉笔教育
 DOMAIN-SUFFIX,fenbi.com
 
+# 飞牛
+DOMAIN-SUFFIX,fnnas.com
+DOMAIN-SUFFIX,fnos.net
+
 ### G
 # 个推
 DOMAIN-SUFFIX,getui.com
@@ -955,6 +959,9 @@ DOMAIN-SUFFIX,qunarcdn.com
 # 全球网测
 DOMAIN-SUFFIX,cnspeedtest.com
 DOMAIN-SUFFIX,duoweisoft.com
+
+# 奇安信
+DOMAIN-SUFFIX,qianxin.com
 
 ### R
 # 人民日报
