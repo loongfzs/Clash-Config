@@ -237,8 +237,6 @@ dns:
 # Foxit Software
       - '+.foxit.com'
       - '+.connectedpdf.com'
-# 肥羊的服务
-      - '+.v1.mk'
 ### G
 # Google
       - '+.1e100.net'

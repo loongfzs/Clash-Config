@@ -132,9 +132,6 @@ DOMAIN-SUFFIX,edgecastcdn.net
 DOMAIN-SUFFIX,foxit.com
 DOMAIN-SUFFIX,connectedpdf.com
 
-# 肥羊的服务
-DOMAIN-SUFFIX,v1.mk
-
 ### G
 # Google
 DOMAIN-SUFFIX,1e100.net
