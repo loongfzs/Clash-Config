@@ -215,21 +215,32 @@ DOMAIN-SUFFIX,landrop.app
 
 ### M
 # Microsoft
-DOMAIN-SUFFIX,ms
 DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,aadrm.com
+DOMAIN-SUFFIX,acompli.com
+DOMAIN-SUFFIX,acompli.net
+DOMAIN-SUFFIX,akadns.net
+DOMAIN-SUFFIX,aspnetcdn.com
+DOMAIN-SUFFIX,assets-yammer.com
 DOMAIN-SUFFIX,ax-msedge.net
 DOMAIN-SUFFIX,azure.com
 DOMAIN-SUFFIX,azure.net
 DOMAIN-SUFFIX,azureedge.net
 DOMAIN-SUFFIX,azurewebsites.net
+DOMAIN-SUFFIX,azureiotcentral.com
+DOMAIN-SUFFIX,azurerms.com
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.net
 DOMAIN-SUFFIX,bingapis.com
+DOMAIN-SUFFIX,cloudapp.net
+DOMAIN-SUFFIX,cloudappsecurity.com
 DOMAIN-SUFFIX,edgesuite.net
 DOMAIN-SUFFIX,footprintdns.com
+DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,live.net
+DOMAIN-SUFFIX,lync.com
 DOMAIN-SUFFIX,microsoft
 DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,microsoft.net
@@ -238,23 +249,55 @@ DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,microsofttranslator.com
 DOMAIN-SUFFIX,microsoft-falcon.io
+DOMAIN-SUFFIX,ms
+DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,msauth.net
-DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN-SUFFIX,msauthimages.net
 DOMAIN-SUFFIX,msecnd.net
 DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,msft.net
 DOMAIN-SUFFIX,msftauth.net
-DOMAIN-SUFFIX,msftstatic.com
+DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN-SUFFIX,msftidentity.com
+DOMAIN-SUFFIX,msidentity.com
 DOMAIN-SUFFIX,msn.com
+DOMAIN-SUFFIX,msocdn.com
+DOMAIN-SUFFIX,msocsp.com
+DOMAIN-SUFFIX,msftstatic.com
+DOMAIN-SUFFIX,o365weve.com
+DOMAIN-SUFFIX,oaspapps.com
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,officeppe.net
+DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,outlookmobile.com
+DOMAIN-SUFFIX,phonefactor.net
+DOMAIN-SUFFIX,public-trust.com
+DOMAIN-SUFFIX,sfbassets.com
 DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,sharepointonline.com
 DOMAIN-SUFFIX,skype.com
+DOMAIN-SUFFIX,skypeassets.com
+DOMAIN-SUFFIX,skypeforbusiness.com
+DOMAIN-SUFFIX,sway-cdn.com
+DOMAIN-SUFFIX,sway-extensions.com
+DOMAIN-SUFFIX,sway.com
+DOMAIN-SUFFIX,trafficmanager.net
+DOMAIN-SUFFIX,uservoice.com
+DOMAIN-SUFFIX,virtualearth.net
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
+DOMAIN-SUFFIX,windowsazure.com
+DOMAIN-SUFFIX,wunderlist.com
+DOMAIN-SUFFIX,yammer.com
+DOMAIN-SUFFIX,yammerusercontent.com
 
 # Visual Studio Code
 DOMAIN-SUFFIX,vscode-cdn.net
@@ -262,7 +305,6 @@ DOMAIN-SUFFIX,vscode-unpkg.net
 DOMAIN-SUFFIX,vscodeedu.app
 DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,exp-tas.com
-DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vscodeedu.com
 
 # Meta(Facebook Instagram)
@@ -413,6 +455,13 @@ DOMAIN-SUFFIX,twilio.com
 
 # Transcend CDN
 DOMAIN-SUFFIX,transcend-cdn.com
+
+# TeraBox
+DOMAIN-SUFFIX,terabox.com
+DOMAIN-SUFFIX,teraboxcdn.com
+
+# TeamViewer
+DOMAIN-SUFFIX,teamviewer.com
 
 ### U
 # UNPKG

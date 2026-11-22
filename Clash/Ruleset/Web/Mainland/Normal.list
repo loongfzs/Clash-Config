@@ -1066,6 +1066,9 @@ DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,weiyun.com
+DOMAIN-SUFFIX,wechatlegal.net
+DOMAIN-SUFFIX,wechatpay.com
+DOMAIN-SUFFIX,weixinsxy.com
 
 # 通信人家园
 DOMAIN-SUFFIX,txrjy.com
@@ -1147,6 +1150,12 @@ DOMAIN-SUFFIX,wpsmail.net
 DOMAIN-SUFFIX,sojump.com
 DOMAIN-SUFFIX,wjx.com
 DOMAIN-SUFFIX,wjx.top
+
+# 唯品会
+DOMAIN-SUFFIX,appsimg.com
+DOMAIN-SUFFIX,appvipshop.com
+DOMAIN-SUFFIX,vip.com
+DOMAIN-SUFFIX,vipstatic.com
 
 ### X
 # 新浪微博
@@ -1305,8 +1314,14 @@ DOMAIN-SUFFIX,tripcdn.com
 DOMAIN-SUFFIX,vipdlt.com
 
 # 迅雷
-DOMAIN-SUFFIX,xunlei.com
+DOMAIN-SUFFIX,00cdn.com
+DOMAIN-SUFFIX,88cdn.com
+DOMAIN-SUFFIX,kanimg.com
+DOMAIN-SUFFIX,kankan.com
+DOMAIN-SUFFIX,p2cdn.com
 DOMAIN-SUFFIX,sandai.net
+DOMAIN-SUFFIX,thundercdn.com
+DOMAIN-SUFFIX,xunlei.com
 
 # 星域CDN
 DOMAIN-SUFFIX,0101cdn.com

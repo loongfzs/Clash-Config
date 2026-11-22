@@ -13,14 +13,17 @@
 ## SRC-PORT,7777 #匹配数据源端口
 
 # Stripe
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,stripecdn.com
-DOMAIN-SUFFIX,stripe.network
-# Stripe Terminal
 DOMAIN-SUFFIX,bbpos.com
 DOMAIN-SUFFIX,stripe-point-of-sale-us-west-2.s3.us-west-2.amazonaws.com
-DOMAIN-SUFFIX,terminal-events.stripe.com
-DOMAIN-SUFFIX,device.stripe-terminal-local-reader.net
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,stripe-terminal-local-reader.net
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.dev
+DOMAIN-SUFFIX,stripe.events
+DOMAIN-SUFFIX,stripe.global
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripeassets.com
+DOMAIN-SUFFIX,stripecdn.com
 
 # Xsolla
 DOMAIN-SUFFIX,xsolla.com
