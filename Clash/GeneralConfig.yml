@@ -122,8 +122,6 @@ dns:
       - '+.api.groq.com'
       - '+.api.together.xyz'
       - '+.console.groq.com'
-      - '+.sydney.bing.com'
-      - '+.ai.azure.com'
       - '+.anthropic.com'
       - '+.auth0.com'
       - '+.chatgpt.com'
