@@ -73,19 +73,18 @@ dns:
     - time-macos.apple.com
     - '+.pool.ntp.org'
   default-nameserver:
-    - 114.114.114.114
     - 223.5.5.5
+    - 223.6.6.6
+    - 119.29.29.29
   nameserver:
-    #- system
     - 'https://doh.360.cn/dns-query'
     - 'https://dns.alidns.com/dns-query'
   fallback:
-    - 'https://mozilla.cloudflare-dns.com/dns-query'
-    - 'https://dns.google/dns-query'
+    - 'https://doh.opendns.com/dns-query'
+    - 'https://anycast.dns.nextdns.io'
   proxy-server-nameserver:
-    #- system
+    - 'https://doh.360.cn/dns-query'
     - 'https://dns.alidns.com/dns-query'
-    - 'https://doh.pub/dns-query'
   fallback-filter:
     geoip: true
     geoip-code: CN
@@ -119,58 +118,36 @@ dns:
       - '+.msn.cn'
 ############# AI.list
 # AI
-# https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-      - 'ai.google.dev'
-      - 'aistudio.google.com'
-      - 'api.githubcopilot.com'
-      - 'api.groq.com'
-      - 'api.together.xyz'
-      - 'bard.google.com'
-      - 'console.groq.com'
-      - 'copilot-proxy.githubusercontent.com'
-      - 'gemini.google.com'
-      - 'geminiweb-pa.clients.google.com'
-      - 'geminiweb-pa.clients6.google.com'
-      - 'generativelanguage.googleapis.com'
-      - 'notebooklm-pa.googleapis.com'
-      - 'notebooklm.google.com'
-      - 'sydney.bing.com'
+# 参考 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
+      - '+.api.groq.com'
+      - '+.api.together.xyz'
+      - '+.console.groq.com'
+      - '+.sydney.bing.com'
       - '+.ai.azure.com'
       - '+.anthropic.com'
       - '+.auth0.com'
-      - '+.bard.google.com'
       - '+.chatgpt.com'
       - '+.clau.de'
       - '+.claude.ai'
       - '+.claude.com'
       - '+.claudeusercontent.com'
       - '+.client-api.arkoselabs.com'
-      - '+.copilot.cloud.microsoft'
-      - '+.copilot.microsoft.com'
       - '+.cursor.com'
       - '+.cursor.sh'
       - '+.events.statsigapi.net'
       - '+.featuregates.org'
-      - '+.gemini.google.com'
       - '+.grazie.ai'
       - '+.grazie.aws.intellij.net'
-      - '+.grok.com'
       - '+.identrust.com'
       - '+.intercom.io'
       - '+.intercomcdn.com'
       - '+.jetbrains.ai'
-      - '+.makersuite.google.com'
-      - '+.meta.ai'
       - '+.mistral.ai'
-      - '+.notebooklm.google'
-      - '+.notebooklm.google.com'
       - '+.oaistatic.com'
       - '+.oaiusercontent.com'
       - '+.openai.com'
       - '+.openaiapi-site.azureedge.net'
       - '+.perplexity.ai'
-      - '+.sora.com'
-      - '+.x.ai'
 ############# Common.list
 ### A
 # Adblock Plus
@@ -832,6 +809,12 @@ dns:
       - '+.trae.ai'
       - '+.ttwebview.com'
       - '+.ttwstatic.com'
-    nameserver-policy:
-      '+.msftconnecttest.com': 'https://dns.alidns.com/dns-query'
-      '+.msftncsi.com': 'https://dns.alidns.com/dns-query'
+  nameserver-policy:
+    '+.msftconnecttest.com':
+      - https://doh.360.cn/dns-query
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    '+.msftncsi.com':
+      - https://doh.360.cn/dns-query
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
