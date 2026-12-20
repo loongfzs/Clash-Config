@@ -8,7 +8,7 @@ mixed-port: 7890
 # socks-port: 7891
 
 # Linux 和 macOS 的 redir 代理端口 (如需使用此功能，请取消注释)
-redir-port: 7891
+# redir-port: 7891
 
 # 透明代理端口 Transparent proxy server port (TProxy TCP and TProxy UDP)
 # tproxy-port: 7893
@@ -37,17 +37,63 @@ unified-delay: true
 tcp-concurrent: true
 
 hosts:
-   'router.internal': 10.0.0.1
-   'storage.internal': 10.0.0.11
-
+  'dns.alidns.com':
+    - 223.5.5.5
+    - 223.6.6.6
+    - '2400:3200::1'
+    - '2400:3200:baba::1'
+  'doh.pub':
+    - 1.12.12.12
+    - 120.53.53.53
+  'dns.adguard-dns.com':
+    - 94.140.14.14
+    - 94.140.15.15
+    - '2a10:50c0::ad1:ff'
+    - '2a10:50c0::ad2:ff'
+  'dns.google':
+    - 8.8.8.8
+    - 8.8.4.4
+    - '2001:4860:4860::8888'
+    - '2001:4860:4860::8844'
+  'dns.google.com':
+    - 8.8.8.8
+    - 8.8.4.4
+    - '2001:4860:4860::8888'
+    - '2001:4860:4860::8844'
+  'one.one.one.one':
+    - 1.1.1.1
+    - 1.0.0.1
+    - '2606:4700:4700::1111'
+    - '2606:4700:4700::1001'
+  'doh.opendns.com':
+    - 146.112.41.2
+    - '2620:119:fc::2'
+  'doh.sb':
+    - 185.222.222.222
+    - 45.11.45.11
+    - '2a11::'
+    - '2a09::'
+  'ordns.he.net':
+    - 74.82.42.42
+    - '2001:470:20::2'
+  'dns.quad9.net':
+    - 9.9.9.9
+    - 149.112.112.112
+    - '2620:fe::9'
+    - '2620:fe::fe'
+  'anycast.dns.nextdns.io':
+    - 45.90.28.0
+    - 45.90.30.0
+    - '2a07:a8c0::'
+    - '2a07:a8c1::'
 dns:
   enable: true
   prefer-h3: true
   cache-algorithm: arc
-  listen: '0.0.0.0:1053'
+  listen: 127.0.0.1:7874
   ipv6: true
   use-hosts: true
-  use-system-hosts: true
+  use-system-hosts: false
   respect-rules: false
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
@@ -83,8 +129,7 @@ dns:
     - 'https://doh.opendns.com/dns-query'
     - 'https://anycast.dns.nextdns.io'
   proxy-server-nameserver:
-    - 'https://doh.360.cn/dns-query'
-    - 'https://dns.alidns.com/dns-query'
+    - udp://127.0.0.1:7874
   fallback-filter:
     geoip: true
     geoip-code: CN
