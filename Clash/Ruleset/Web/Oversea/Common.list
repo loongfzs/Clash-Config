@@ -41,6 +41,10 @@ DOMAIN-SUFFIX,edgekey.net
 DOMAIN-SUFFIX,adidas.com
 
 ### B
+# BrowserLeaks
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,browserleaks.net
+DOMAIN-SUFFIX,browserleaks.org
 
 ### C
 # Cloudflare
@@ -123,6 +127,7 @@ DOMAIN-SUFFIX,stackoverflow.com
 # Fastly
 DOMAIN-SUFFIX,fastly.net
 DOMAIN-SUFFIX,fastly.com
+DOMAIN-SUFFIX,fastly-analytics.com
 DOMAIN-SUFFIX,fastly-edge.com
 
 # Edgecast

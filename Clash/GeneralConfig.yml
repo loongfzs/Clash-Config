@@ -50,16 +50,6 @@ hosts:
     - 94.140.15.15
     - '2a10:50c0::ad1:ff'
     - '2a10:50c0::ad2:ff'
-  'dns.google':
-    - 8.8.8.8
-    - 8.8.4.4
-    - '2001:4860:4860::8888'
-    - '2001:4860:4860::8844'
-  'dns.google.com':
-    - 8.8.8.8
-    - 8.8.4.4
-    - '2001:4860:4860::8888'
-    - '2001:4860:4860::8844'
   'one.one.one.one':
     - 1.1.1.1
     - 1.0.0.1
@@ -73,6 +63,16 @@ hosts:
     - 45.11.45.11
     - '2a11::'
     - '2a09::'
+  'dns.google':
+    - 8.8.8.8
+    - 8.8.4.4
+    - '2001:4860:4860::8888'
+    - '2001:4860:4860::8844'
+  'dns.google.com':
+    - 8.8.8.8
+    - 8.8.4.4
+    - '2001:4860:4860::8888'
+    - '2001:4860:4860::8844'
   'ordns.he.net':
     - 74.82.42.42
     - '2001:470:20::2'
@@ -129,7 +129,8 @@ dns:
     - 'https://doh.opendns.com/dns-query'
     - 'https://anycast.dns.nextdns.io'
   proxy-server-nameserver:
-    - udp://127.0.0.1:7874
+    - 'https://doh.360.cn/dns-query'
+    - 'https://dns.alidns.com/dns-query'
   fallback-filter:
     geoip: true
     geoip-code: CN
@@ -191,6 +192,24 @@ dns:
       - '+.openai.com'
       - '+.openaiapi-site.azureedge.net'
       - '+.perplexity.ai'
+############# Apple.list
+# Apple
+      - '+.apple'
+      - '+.aaplimg.com'
+      - '+.apple-cloudkit.com'
+      - '+.apple-dns.net'
+      - '+.apple-livephotoskit.com'
+      - '+.apple-mapkit.com'
+      - '+.apple.co'
+      - '+.apple.com'
+      - '+.apple.news'
+      - '+.appstore.com'
+      - '+.apzones.com'
+      - '+.icloud-content.com'
+      - '+.icloud.com'
+      - '+.itunes.com'
+      - '+.me.com'
+      - '+.mzstatic.com'
 ############# Common.list
 ### A
 # Adblock Plus
@@ -212,14 +231,13 @@ dns:
       - '+.akamaihd.net'
       - '+.akamaistream.net'
       - '+.edgekey.net'
-# Apkpure
-      - '+.apkpure.com'
-      - '+.cdnpure.com'
-      - '+.pureapk.com'
-      - '+.winudf.com'
 # Adidas
       - '+.adidas.com'
 ### B
+# BrowserLeaks
+      - '+.browserleaks.com'
+      - '+.browserleaks.net'
+      - '+.browserleaks.org'
 ### C
 # Cloudflare
       - '+.cf-ipfs.com'
@@ -291,6 +309,7 @@ dns:
 # Fastly
       - '+.fastly.net'
       - '+.fastly.com'
+      - '+.fastly-analytics.com'
       - '+.fastly-edge.com'
 # Edgecast
       - '+.edgecastcdn.net'
@@ -668,24 +687,6 @@ dns:
       - '+.ippure.com'
 # IPinfo
       - '+.ipinfo.io'
-############# Apple.list
-# Apple
-      - '+.apple'
-      - '+.aaplimg.com'
-      - '+.apple-cloudkit.com'
-      - '+.apple-dns.net'
-      - '+.apple-livephotoskit.com'
-      - '+.apple-mapkit.com'
-      - '+.apple.co'
-      - '+.apple.com'
-      - '+.apple.news'
-      - '+.appstore.com'
-      - '+.apzones.com'
-      - '+.icloud-content.com'
-      - '+.icloud.com'
-      - '+.itunes.com'
-      - '+.me.com'
-      - '+.mzstatic.com'
 ############# Communication.list
 # Telegram
       - '+.cdn-telegram.org'
@@ -695,6 +696,69 @@ dns:
       - '+.telesco.pe'
       - '+.telegram.me'
       - '+.telegram.org'
+############# DNS.list
+# Adguard DNS
+      - '+.adguard-dns.com'
+# Cisco OpenDNS
+      - '+.opendns.com'
+# Cloudflare DNS
+      - 'one.one.one.one'
+# DNS.SB
+      - '+.doh.sb'
+      - '+.dns.sb'
+# Google Public DNS
+# Hurricane Electric Public Recursor
+      - '+.he.net'
+# Quad9 DNS
+      - '+.quad9.net'
+# NextDNS
+      - '+.nextdns.io'
+# CleanBrowsing
+      - '+.cleanbrowsing.org'
+# SurfsharkDNS
+      - '+.surfsharkdns.com'
+# WikimediaDNS
+      - '+.wikimedia-dns.org'
+# BebasDNS by BebasID
+      - '+.bebasid.com'
+# Caliph DNS
+      - '+.caliph.dev'
+# CERT-EE
+      - '+.cert.ee'
+# CIRA Canadian Shield
+      - '+.cira.ca'
+# Control D
+      - '+.controld.com'
+# CZ.NIC ODVR
+      - '+.nic.cz'
+# DeCloud Us
+      - '+.decloudus.com'
+# Digitale Gesellschaft
+      - '+.digitale-gesellschaft.ch'
+# DNS4EU
+      - '+.joindns4.eu'
+# DNS for Family
+      - '+.dnsforfamily.com'
+# DNS Forge
+      - '+.dnsforge.de'
+# DNSGuard
+      - '+.dnsguard.pub'
+# HaGeZi
+      - '+.hagezi.org'
+# Jupitr DNS
+      - '+.jupitrdns.com'
+# Libre DNS
+      - '+.libredns.gr'
+# Marbled Fennec
+      - '+.marbledfennec.net'
+# NWPS.fi
+      - '+.nwps.fi'
+# OpenBLD.net
+      - '+.openbld.net'
+# RabbitDNS
+      - '+.rabbitdns.org'
+# Switch Public DNS
+      - '+.switch.ch'
 ############# GamingPlatform.list
 # 反作弊平台
 # EAC
@@ -852,6 +916,22 @@ dns:
       - '+.trae.ai'
       - '+.ttwebview.com'
       - '+.ttwstatic.com'
+############# Pay.list
+# Stripe
+      - '+.bbpos.com'
+      - '+.stripe-point-of-sale-us-west-2.s3.us-west-2.amazonaws.com'
+      - '+.link.com'
+      - '+.stripe-terminal-local-reader.net'
+      - '+.stripe.com'
+      - '+.stripe.dev'
+      - '+.stripe.events'
+      - '+.stripe.global'
+      - '+.stripe.network'
+      - '+.stripeassets.com'
+      - '+.stripecdn.com'
+# Xsolla
+      - '+.xsolla.com'
+      - '+.xsolla.net'
   nameserver-policy:
     '+.msftconnecttest.com':
       - https://doh.360.cn/dns-query
