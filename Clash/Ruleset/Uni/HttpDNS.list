@@ -1,55 +1,17 @@
 ## === HTTPDNS ===
 
 ## 规则编写示例
-## 排序在上的规则优先生效
-## PROCESS-NAME,curl #匹配本机进程
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
 ## DOMAIN-KEYWORD,google #匹配域名关键字
 ## DOMAIN,google.com #匹配域名
 ## IP-CIDR,127.0.0.0/8 #匹配数据目标IP，同时解析对应域名
 ## IP-CIDR,223.5.5.5/32,no-resolve #匹配数据目标IP，不解析域名
-## SRC-IP-CIDR,192.168.1.201/32 #匹配数据发起IP
-## DST-PORT,80 #匹配数据目标端口
-## SRC-PORT,7777 #匹配数据源端口
+## GEOSITE,XXX #使用GEOSITE数据库
+## 完整示例请看 https://wiki.metacubex.one/config/rules/
+
+GEOSITE,category-httpdns-cn
 
 # DOMAIN
-# Alibaba
-DOMAIN,httpdns.alicdn.com
-# Aliyun
-DOMAIN,httpdns-api.aliyuncs.com
-DOMAIN,httpdns-sc.aliyuncs.com
-# Baidu
-DOMAIN,httpsdns.baidu.com
-DOMAIN,httpdns.baidu.com
-DOMAIN,httpdns.baidubce.com
-DOMAIN,httpdns.bcelive.com
-# Bilibili 哔哩哔哩
-DOMAIN,httpdns.bilivideo.com
-# DNSPod
-DOMAIN-SUFFIX,httpdns.pro
-# Huawei
-DOMAIN,httpdns.c.cdnhwc2.com
-# 快手
-DOMAIN,httpdns.kwd.inkuai.com
-DOMAIN,kuaishou.httpdns.pro
-# JD
-DOMAIN,dns.jd.com
-# Kugou 酷狗音乐
-DOMAIN,httpdns.kg.qq.com
-# NetEase
-DOMAIN,httpdns.n.netease.com
-DOMAIN,httpdns.music.163.com
-DOMAIN,music.httpdns.c.163.com
-DOMAIN,lofter.httpdns.c.163.com
-# Volcengine
-DOMAIN,httpdns.volcengineapi.com
-# Weibo
-DOMAIN,dns.weibo.cn
-# Weixin
-DOMAIN,dns.weixin.qq.com
-DOMAIN,dns.weixin.qq.com.cn
-# Yunxin
-DOMAIN,httpdns.yunxindns.com
 # 又拍云
 DOMAIN,httpdns.upyun.com
 

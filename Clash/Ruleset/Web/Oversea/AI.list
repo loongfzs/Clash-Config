@@ -1,48 +1,12 @@
 ## === AI(美国) ===
-# 同步 Fallback-filter
 
 ## 规则编写示例
-## 排序在上的规则优先生效
-## PROCESS-NAME,curl #匹配本机进程
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
 ## DOMAIN-KEYWORD,google #匹配域名关键字
 ## DOMAIN,google.com #匹配域名
 ## IP-CIDR,127.0.0.0/8 #匹配数据目标IP，同时解析对应域名
 ## IP-CIDR,223.5.5.5/32,no-resolve #匹配数据目标IP，不解析域名
-## SRC-IP-CIDR,192.168.1.201/32 #匹配数据发起IP
-## DST-PORT,80 #匹配数据目标端口
-## SRC-PORT,7777 #匹配数据源端口
+## GEOSITE,XXX #使用GEOSITE数据库
+## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-# AI
-# 参考 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,antigravity
-DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,openai
-DOMAIN,api.groq.com
-DOMAIN,api.together.xyz
-DOMAIN,console.groq.com
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,clau.de
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,grazie.ai
-DOMAIN-SUFFIX,grazie.aws.intellij.net
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,jetbrains.ai
-DOMAIN-SUFFIX,mistral.ai
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-DOMAIN-SUFFIX,perplexity.ai
+GEOSITE,category-ai-!cn

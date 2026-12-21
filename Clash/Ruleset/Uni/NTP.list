@@ -1,30 +1,15 @@
 ## === 时间同步（NTP） ===
 
 ## 规则编写示例
-## 排序在上的规则优先生效
-## PROCESS-NAME,curl #匹配本机进程
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
 ## DOMAIN-KEYWORD,google #匹配域名关键字
 ## DOMAIN,google.com #匹配域名
 ## IP-CIDR,127.0.0.0/8 #匹配数据目标IP，同时解析对应域名
 ## IP-CIDR,223.5.5.5/32,no-resolve #匹配数据目标IP，不解析域名
+## GEOSITE,XXX #使用GEOSITE数据库
+## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-# 高通中国提供 NTP 服务
-# DOMAIN,time.izatcloud.net
-# DOMAIN,time.gpsonextra.net
+GEOSITE,category-ntp
 
-# 海康威视公共 NTP 服务器
-# DOMAIN,hik-time.ys7.com
-# DOMAIN,time.ys7.com
-
-# 微软 Windows NTP 服务器
-DOMAIN,time.windows.com
-
-# Cloudflare NTP 服务器
-DOMAIN,time.cloudflare.com
-
-# Amazon Time Sync
-DOMAIN,time.aws.com
-
-# pool.ntp.org
-DOMAIN-SUFFIX,pool.ntp.org
+# 网络时间协议 (NTP)
+DST-PORT,123

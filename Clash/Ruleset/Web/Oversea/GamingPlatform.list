@@ -1,125 +1,13 @@
 ## === 游戏平台 ===
-# 同步 Fallback-filter
 
 ## 规则编写示例
-## 排序在上的规则优先生效
-## PROCESS-NAME,curl #匹配本机进程
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
 ## DOMAIN-KEYWORD,google #匹配域名关键字
 ## DOMAIN,google.com #匹配域名
 ## IP-CIDR,127.0.0.0/8 #匹配数据目标IP，同时解析对应域名
 ## IP-CIDR,223.5.5.5/32,no-resolve #匹配数据目标IP，不解析域名
-## SRC-IP-CIDR,192.168.1.201/32 #匹配数据发起IP
-## DST-PORT,80 #匹配数据目标端口
-## SRC-PORT,7777 #匹配数据源端口
+## GEOSITE,XXX #使用GEOSITE数据库
+## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-# 反作弊平台
-# EAC
-DOMAIN-SUFFIX,easy.ac
-DOMAIN-SUFFIX,eac-cdn.com
-
-# BattlEye
-DOMAIN-SUFFIX,battleye.com
-
-# Bethesda 贝塞斯达
-DOMAIN-SUFFIX,beth.games
-DOMAIN-SUFFIX,bethesda.net
-DOMAIN-SUFFIX,bethesdagamestudios.com
-DOMAIN-SUFFIX,bethsoft.com
-
-# Blizzard
-DOMAIN-SUFFIX,battle.net
-DOMAIN-SUFFIX,battlenet.com
-DOMAIN-SUFFIX,blizzard.com
-
-# Discord
-DOMAIN-SUFFIX,discord.co
-DOMAIN-SUFFIX,discord.com
-DOMAIN-SUFFIX,discord.gg
-DOMAIN-SUFFIX,discord.media
-DOMAIN-SUFFIX,discordapp.com
-DOMAIN-SUFFIX,discordapp.net
-
-# EA游戏平台 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Origin.list
-DOMAIN-SUFFIX,ea.com
-DOMAIN-SUFFIX,origin.com
-# 聊天/好友服务
-DOMAIN-SUFFIX,tnt-ea.com
-
-# EPIC 虚幻游戏平台
-DOMAIN-SUFFIX,epicgames.com
-DOMAIN-SUFFIX,epicgames.dev
-DOMAIN-SUFFIX,helpshift.com
-DOMAIN-SUFFIX,paragon.com
-DOMAIN-SUFFIX,unrealengine.com
-
-# GOG游戏平台
-DOMAIN-SUFFIX,gog.com
-DOMAIN-SUFFIX,gog-statics.com
-DOMAIN-SUFFIX,gog.qtlglb.com
-
-# Hitman/ioi
-DOMAIN-SUFFIX,ioi.dk
-DOMAIN-SUFFIX,hitman.io
-
-# Sony https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list
-DOMAIN-SUFFIX,playstation.com
-DOMAIN-SUFFIX,playstationnetwork.com
-DOMAIN-SUFFIX,sony.com
-DOMAIN-SUFFIX,sonyentertainmentnetwork.com
-DOMAIN-SUFFIX,playstation.net
-
-# Steam 游戏平台 https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Steam.list https://steamcommunity.com/discussions/forum/1/154644349172660302/
-DOMAIN-SUFFIX,steam-api.com
-DOMAIN-SUFFIX,steam-chat.com
-DOMAIN-SUFFIX,steamcommunity.com
-DOMAIN-SUFFIX,steamgames.com
-DOMAIN-SUFFIX,steampowered.com
-DOMAIN-SUFFIX,steamstatic.com
-DOMAIN-SUFFIX,steamusercontent.com
-DOMAIN-SUFFIX,valvesoftware.com
-# Steam定位
-DOMAIN,ext1-hkg1.steamserver.net
-DOMAIN,ext2-hkg1.steamserver.net
-DOMAIN,ext3-hkg1.steamserver.net
-DOMAIN,ext4-hkg1.steamserver.net
-DOMAIN,ext5-hkg1.steamserver.net
-DOMAIN,ext6-hkg1.steamserver.net
-DOMAIN,ext7-hkg1.steamserver.net
-DOMAIN,ext1-tyo3.steamserver.net
-DOMAIN,ext2-tyo3.steamserver.net
-DOMAIN,ext3-tyo3.steamserver.net
-DOMAIN,ext4-tyo3.steamserver.net
-DOMAIN,ext1-sgp1.steamserver.net
-DOMAIN,ext2-sgp1.steamserver.net
-DOMAIN,ext3-sgp1.steamserver.net
-DOMAIN,ext4-sgp1.steamserver.net
-DOMAIN,ext1-lax1.steamserver.net
-DOMAIN,ext2-lax1.steamserver.net
-
-# Nintendo 任天堂 https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Nintendo.list
-DOMAIN-SUFFIX,nintendo.co.jp
-DOMAIN-SUFFIX,nintendo.com
-DOMAIN-SUFFIX,nintendo.net
-DOMAIN-SUFFIX,nintendowifi.net
-
-# R星游戏
-DOMAIN-SUFFIX,rockstargames.com
-
-# Ubisoft
-DOMAIN-SUFFIX,ubisoft.com
-DOMAIN-SUFFIX,uplay.com
-DOMAIN-SUFFIX,ubi.com
-DOMAIN-SUFFIX,ubi.li
-
-# Xbox https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Xbox.list
-DOMAIN-SUFFIX,xbox.com
-DOMAIN-SUFFIX,xboxab.com
-DOMAIN-SUFFIX,xboxab.net
-DOMAIN-SUFFIX,xboxlive.com
-DOMAIN-SUFFIX,xboxservice.com
-DOMAIN-SUFFIX,xboxservices.com
-DOMAIN-SUFFIX,gamepass.com
-
-# Valorant
-DOMAIN-SUFFIX,playvalorant.com
+GEOSITE,category-games-!cn
+GEOSITE,sony

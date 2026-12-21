@@ -35,7 +35,9 @@ log-level: debug
 unified-delay: true
 # TCP并发
 tcp-concurrent: true
-
+# 使用geoip.dat数据库
+# 当为true时使用geoip.dat数据库，默认(可不写)为false,使用Country.mmdb数据库。
+geodata-mode: true
 hosts:
   'dns.alidns.com':
     - 223.5.5.5
@@ -86,6 +88,10 @@ hosts:
     - 45.90.30.0
     - '2a07:a8c0::'
     - '2a07:a8c1::'
+  'geosite:category-ads':
+    - '127.0.0.1'
+  'geosite:category-telemetry':
+    - '127.0.0.1'
 dns:
   enable: true
   prefer-h3: true
@@ -136,6 +142,48 @@ dns:
     geoip-code: CN
     geosite:
       - gfw
+      - category-ai-!cn
+      - apple
+      - amazon@!cn
+      - amd@!cn
+      - asus@!cn
+      - google
+      - kakao
+      - microsoft
+      - mozilla
+      - nvidia
+      - spaceship
+      - yahoo
+      - linguee
+      - tor
+      - category-browser-!cn
+      - category-cdn-!cn
+      - category-cn-expat
+      - category-dev
+      - category-ecommerce
+      - category-emby
+      - category-flight-simulator
+      - category-forums
+      - category-media
+      - category-mobile-repair
+      - category-netdisk-!cn
+      - category-orgs
+      - category-password-management
+      - category-porn
+      - category-scholar-!cn
+      - category-social-media-!cn
+      - category-vpnservices
+      - category-web-archive
+      - geolocation-!cn
+      - category-communication
+      - category-game-platforms-download
+      - category-games-!cn
+      - sony
+      - category-entertainment
+      - category-speedtest@!cn
+      - category-cryptocurrency
+      - category-finance
+      - youtube
     ipcidr:
       # https://en.wikipedia.org/wiki/Reserved_IP_addresses
       - ::/128
@@ -162,349 +210,14 @@ dns:
       - '+.google.cn'
 # 微软中国
       - '+.msn.cn'
-############# AI.list
-# AI
-# 参考 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-      - '+.api.groq.com'
-      - '+.api.together.xyz'
-      - '+.console.groq.com'
-      - '+.anthropic.com'
-      - '+.auth0.com'
-      - '+.chatgpt.com'
-      - '+.clau.de'
-      - '+.claude.ai'
-      - '+.claude.com'
-      - '+.claudeusercontent.com'
-      - '+.client-api.arkoselabs.com'
-      - '+.cursor.com'
-      - '+.cursor.sh'
-      - '+.events.statsigapi.net'
-      - '+.featuregates.org'
-      - '+.grazie.ai'
-      - '+.grazie.aws.intellij.net'
-      - '+.identrust.com'
-      - '+.intercom.io'
-      - '+.intercomcdn.com'
-      - '+.jetbrains.ai'
-      - '+.mistral.ai'
-      - '+.oaistatic.com'
-      - '+.oaiusercontent.com'
-      - '+.openai.com'
-      - '+.openaiapi-site.azureedge.net'
-      - '+.perplexity.ai'
-############# Apple.list
-# Apple
-      - '+.apple'
-      - '+.aaplimg.com'
-      - '+.apple-cloudkit.com'
-      - '+.apple-dns.net'
-      - '+.apple-livephotoskit.com'
-      - '+.apple-mapkit.com'
-      - '+.apple.co'
-      - '+.apple.com'
-      - '+.apple.news'
-      - '+.appstore.com'
-      - '+.apzones.com'
-      - '+.icloud-content.com'
-      - '+.icloud.com'
-      - '+.itunes.com'
-      - '+.me.com'
-      - '+.mzstatic.com'
 ############# Common.list
-### A
-# Adblock Plus
-      - '+.adblockplus.org'
-# ASUS
-      - '+.asus.com'
-# AWS
-      - '+.aws'
-      - '+.aws.com'
-      - '+.amazon'
-      - '+.amazon.com'
-      - '+.amazonaws.com'
-      - '+.cloudfront.net'
-# Akamai
-      - '+.akadns.net'
-      - '+.akamai.net'
-      - '+.akamaized.net'
-      - '+.akamaiedge.net'
-      - '+.akamaihd.net'
-      - '+.akamaistream.net'
-      - '+.edgekey.net'
-# Adidas
-      - '+.adidas.com'
-### B
 # BrowserLeaks
       - '+.browserleaks.com'
+      - '+.browserleaks.io'
       - '+.browserleaks.net'
       - '+.browserleaks.org'
-### C
-# Cloudflare
-      - '+.cf-ipfs.com'
-      - '+.cloudflare-dns.com'
-      - '+.cloudflare-ech.com'
-      - '+.cloudflare-ipfs.com'
-      - '+.cloudflare-quic.com'
-      - '+.cloudflare.com'
-      - '+.cloudflare.net'
-      - '+.cloudflareaccess.com'
-      - '+.cloudflareapps.com'
-      - '+.cloudflarebolt.com'
-      - '+.cloudflareclient.com'
-      - '+.cloudflareinsights.com'
-      - '+.cloudflaremirrors.com'
-      - '+.cloudflareok.com'
-      - '+.cloudflarepreview.com'
-      - '+.cloudflareresolve.com'
-      - '+.cloudflaressl.com'
-      - '+.cloudflarestatus.com'
-      - '+.cloudflarestorage.com'
-      - '+.cloudflarestream.com'
-      - '+.cloudflaretest.com'
-      - '+.cloudflarewarp.com'
-      - '+.every1dns.net'
-      - '+.pacloudflare.com'
-      - '+.pages.dev'
-      - '+.trycloudflare.com'
-      - '+.videodelivery.net'
-      - '+.warp.plus'
-      - '+.workers.dev'
-# Contentful
-      - '+.contentful.com'
-      - '+.ctfassets.net'
-### D
-# Duckduckgo
-      - '+.duckduckgo.com'
 # 毒奶
       - '+.limbopro.com'
-# DeepL
-      - '+.deepl.com'
-# Daum（Kakao 运营）
-      - '+.daumcdn.net'
-# Docker
-      - '+.docker.com'
-      - '+.docker.io'
-      - '+.dockerhub.com'
-      - '+.compose-spec.io'
-# Developer
-      - '+.apache.org'
-      - '+.elastic.co'
-      - '+.elastic.com'
-      - '+.gcr.io'
-      - '+.gitlab.com'
-      - '+.gitlab.io'
-      - '+.jitpack.io'
-      - '+.maven.org'
-      - '+.medium.com'
-      - '+.mvnrepository.com'
-      - '+.quay.io'
-      - '+.redhat.com'
-      - '+.sonatype.org'
-      - '+.sourcegraph.com'
-      - '+.spring.io'
-      - '+.spring.net'
-      - '+.stackoverflow.com'
-### E
-### F
-# Fastly
-      - '+.fastly.net'
-      - '+.fastly.com'
-      - '+.fastly-analytics.com'
-      - '+.fastly-edge.com'
-# Edgecast
-      - '+.edgecastcdn.net'
-# Foxit Software
-      - '+.foxit.com'
-      - '+.connectedpdf.com'
-### G
-# Google
-      - '+.1e100.net'
-      - '+.android.com'
-      - '+.g.co'
-      - '+.ggpht.com'
-      - '+.goo.gl'
-      - '+.google.com'
-      - '+.googlevideo.com'
-      - '+.goog'
-      - '+.google'
-      - '+.googleusercontent.com'
-      - '+.googleapis.com'
-      - '+.gstatic.com'
-      - '+.gmail.com'
-      - '+.gvt0.com'
-      - '+.gvt1.com'
-      - '+.gvt2.com'
-      - '+.gvt3.com'
-      - '+.gvt5.com'
-      - '+.gvt4.com'
-      - '+.gvt6.com'
-      - '+.gvt7.com'
-      - '+.gvt9.com'
-      - '+.xn--ngstr-lra8j.com'
-      - '+.youtu.be'
-      - '+.youtube-nocookie.com'
-      - '+.youtube.com'
-      - '+.yt.be'
-      - '+.ytimg.com'
-      - '+.recaptcha.net'
-      - '+.withgoogle.com'
-# Github
-      - '+.github.com'
-      - '+.github.io'
-      - '+.githubassets.com'
-      - '+.githubcopilot.com'
-      - '+.githubusercontent.com'
-# Gigabyte
-      - '+.aorus.com'
-      - '+.gigabyte.com'
-### H
-# Hcaptcha
-      - '+.hcaptcha.com'
-### I
-# Internet Archive
-      - '+.archive.org'
-# IMDB
-      - '+.imdb.com'
-      - '+.media-imdb.com'
-# Imgur 图床
-      - '+.imgur.com'
-      - '+.imgurinc.com'
-# ITDOG
-      - '+.itdog.plus'
-# IPLEAK
-      - '+.ipleak.net'
-# ImmortalWrt
-      - '+.immortalwrt.org'
-### J
-# jQuery,a fast, small, and feature-rich JavaScript library
-      - '+.jquery.com'
-### K
-### L
-# Landrop
-      - '+.landrop.app'
-### M
-# Microsoft
-      - '+.1drv.com'
-      - '+.aadrm.com'
-      - '+.1drv.com'
-      - '+.aadrm.com'
-      - '+.acompli.com'
-      - '+.acompli.net'
-      - '+.akadns.net'
-      - '+.aspnetcdn.com'
-      - '+.assets-yammer.com'
-      - '+.ax-msedge.net'
-      - '+.azure.com'
-      - '+.azure.net'
-      - '+.azureedge.net'
-      - '+.azurewebsites.net'
-      - '+.azureiotcentral.com'
-      - '+.azurerms.com'
-      - '+.bing.com'
-      - '+.bing.net'
-      - '+.bingapis.com'
-      - '+.cloudapp.net'
-      - '+.cloudappsecurity.com'
-      - '+.edgesuite.net'
-      - '+.footprintdns.com'
-      - '+.hotmail.com'
-      - '+.live.com'
-      - '+.linkedin.com'
-      - '+.live.com'
-      - '+.live.net'
-      - '+.lync.com'
-      - '+.microsoft'
-      - '+.microsoft.com'
-      - '+.microsoft.net'
-      - '+.microsoftapp.net'
-      - '+.microsoftonline.com'
-      - '+.microsoftpersonalcontent.com'
-      - '+.microsofttranslator.com'
-      - '+.microsoft-falcon.io'
-      - '+.ms'
-      - '+.msappproxy.net'
-      - '+.msauth.net'
-      - '+.msauthimages.net'
-      - '+.msecnd.net'
-      - '+.msedge.net'
-      - '+.msft.net'
-      - '+.msftauth.net'
-      - '+.msftauthimages.net'
-      - '+.msftidentity.com'
-      - '+.msidentity.com'
-      - '+.msn.com'
-      - '+.msocdn.com'
-      - '+.msocsp.com'
-      - '+.msftstatic.com'
-      - '+.o365weve.com'
-      - '+.oaspapps.com'
-      - '+.office.com'
-      - '+.office.net'
-      - '+.office365.com'
-      - '+.officeppe.net'
-      - '+.omniroot.com'
-      - '+.onedrive.com'
-      - '+.onenote.com'
-      - '+.onenote.net'
-      - '+.outlook.com'
-      - '+.outlookmobile.com'
-      - '+.phonefactor.net'
-      - '+.public-trust.com'
-      - '+.sfbassets.com'
-      - '+.sharepoint.com'
-      - '+.sharepointonline.com'
-      - '+.skype.com'
-      - '+.skypeassets.com'
-      - '+.skypeforbusiness.com'
-      - '+.sway-cdn.com'
-      - '+.sway-extensions.com'
-      - '+.sway.com'
-      - '+.trafficmanager.net'
-      - '+.uservoice.com'
-      - '+.virtualearth.net'
-      - '+.visualstudio.com'
-      - '+.windows-ppe.net'
-      - '+.windows.com'
-      - '+.windows.net'
-      - '+.windowsazure.com'
-      - '+.wunderlist.com'
-      - '+.yammer.com'
-      - '+.yammerusercontent.com'
-# Visual Studio Code
-      - '+.vscode-cdn.net'
-      - '+.vscode-unpkg.net'
-      - '+.vscodeedu.app'
-      - '+.vscode.dev'
-      - '+.exp-tas.com'
-      - '+.vscodeedu.com'
-# Meta(Facebook Instagram)
-      - '+.cdninstagram.com'
-      - '+.facebook.com'
-      - '+.fbcdn.com'
-      - '+.fbcdn.net'
-      - '+.instagram.com'
-# Mozilla Corporation
-      - '+.bugzilla.org'
-      - '+.extensionworkshop.com'
-      - '+.firefox.com'
-      - '+.firefoxusercontent.com'
-      - '+.mozillademos.org'
-      - '+.mozit.cloud'
-      - '+.getpocket.com'
-      - '+.pocket-image-cache.com'
-      - '+.seamonkey-project.org'
-      - '+.thunderbird.net'
-      - '+.rustup.rs'
-      - '+.rust-lang.org'
-      - '+.crates.io'
-      - '+.docs.rs'
-      - '+.mofoprod.net'
-      - '+.mozaws.net'
-      - '+.mozgcp.net'
-      - '+.mozilla.com'
-      - '+.mozilla.community'
-      - '+.mozilla.net'
-      - '+.mozilla.org'
 # 名字生成器
       - '+.qmsjmfb.com'
 # 妙佑医疗
@@ -512,190 +225,14 @@ dns:
       - '+.mayoclinichealthsystem.org'
 # MediSearch
       - '+.medisearch.io'
-### N
-# Notion
-      - '+.notion-static.com'
-      - '+.notion.com'
-      - '+.notion.new'
-      - '+.notion.site'
-      - '+.notion.so'
-# NVIDIA
-      - '+.nvidia.com'
-# NIKE
-      - '+.nike.com'
-      - '+.nike.com.hk'
-      - '+.nikecdn.com'
-      - '+.nikecloud.com'
-      - '+.niketracking.com'
-      - '+.static-nike.com'
-      - '+.swoo.sh'
-      - '+.swoosh.com'
-### O
-# Ookla
-      - '+.downdetector.com'
-      - '+.downdetectorapi.com'
 # OMDb API
       - '+.omdbapi.com'
-# OpenWrt
-      - '+.openwrt.org'
-### P
-# Pinterest
-      - '+.pinimg.com'
-      - '+.pinterest.com'
-# Pixiv
-      - '+.pixiv.net'
-      - '+.pximg.net'
-# Porn
-      - '+.8teenxxx.com'
-      - '+.ahcdn.com'
-      - '+.bcvcdn.com'
-      - '+.bongacams.com'
-      - '+.chaturbate.com'
-      - '+.dditscdn.com'
-      - '+.livejasmin.com'
-      - '+.phncdn.com'
-      - '+.phprcdn.com'
-      - '+.pornhub.com'
-      - '+.pornhubpremium.com'
-      - '+.rdtcdn.com'
-      - '+.redtube.com'
-      - '+.sb-cd.com'
-      - '+.spankbang.com'
-      - '+.t66y.com'
-      - '+.xhamster.com'
-      - '+.xnxx-cdn.com'
-      - '+.xnxx.com'
-      - '+.xvideos-cdn.com'
-      - '+.xvideos.com'
-      - '+.ypncdn.com'
 # PeeringDB
       - '+.peeringdb.com'
-# Ping0
-      - '+.ping0.cc'
-### Q
-# Quora
-      - '+.quora.com'
 # Quantumult X APP
       - '+.quantumult.app'
-### R
-# Reddit
-      - '+.redd.it'
-      - '+.reddit.com'
-      - '+.redditmedia.com'
-      - '+.redditstatic.com'
-# RoboForm
-      - '+.roboform.com'
 # RevenueCat
       - '+.revenuecat.com'
-### S
-# Ookla Speedtest
-      - '+.speedtest.net'
-# Spaceship
-      - '+.spaceship.com'
-      - '+.spaceship-cdn.com'
-### T
-# Tor
-      - '+.torproject.org'
-# Twilio
-      - '+.twilio.com'
-# Transcend CDN
-      - '+.transcend-cdn.com'
-# TeraBox
-      - '+.terabox.com'
-      - '+.teraboxcdn.com'
-# TeamViewer
-      - '+.teamviewer.com'
-### U
-# UNPKG
-      - '+.unpkg.com'
-### V
-# V2EX
-      - '+.v2ex.com'
-### W
-# Wikipedia 维基百科
-      - '+.mediawiki.org'
-      - '+.wikibooks.org'
-      - '+.wikidata.org'
-      - '+.wikileaks.org'
-      - '+.wikimedia.org'
-      - '+.wikinews.org'
-      - '+.wikipedia.org'
-      - '+.wikiquote.org'
-      - '+.wikisource.org'
-      - '+.wikiversity.org'
-      - '+.wikivoyage.org'
-      - '+.wiktionary.org'
-### X
-# Xmind
-      - '+.xmind.app'
-# X(Twitter)
-      - '+.t.co'
-      - '+.twimg.com'
-      - '+.twitter.com'
-      - '+.x.com'
-### Y
-# Yandex
-      - '+.yandex.net'
-      - '+.yastatic.net'
-### Z
-# zxinc.org（实用工具库）
-      - '+.zxinc.org'
-### 0
-### 1
-# 1Password
-      - '+.1password.com'
-      - '+.1passwordservices.com'
-### 2
-### 3
-### 4
-### 5
-### 6
-### 7
-### 8
-### 9
-### 其他
-### 特殊
-## 证书验证
-# Amazon Trust Services
-      - '+.amazontrust.com'
-# Comodo UserTrust
-      - '+.usertrust.com'
-# DigiCert
-      - '+.digicert.com'
-# Let's Encrypt
-      - '+.lencr.org'
-# ocsp-certum
-      - '+.ocsp-certum.com'
-# Sectigo
-      - '+.sectigo.com'
-## CDN
-# jsDelivr
-      - '+.jsdelivr.com'
-      - '+.jsdelivr.net'
-# BootstrapCDN
-      - '+.bootstrapcdn.com'
-# IP测试
-# ipify API
-      - '+.ipify.org'
-# ip.sb
-      - '+.ip.sb'
-# lvhai.org
-      - '+.lvhai.org'
-# IP-API
-      - '+.ip-api.com'
-# IPPure
-      - '+.ippure.com'
-# IPinfo
-      - '+.ipinfo.io'
-############# Communication.list
-# Telegram
-      - '+.cdn-telegram.org'
-      - '+.t.me'
-      - '+.tdesktop.com'
-      - '+.telegra.ph'
-      - '+.telesco.pe'
-      - '+.telegram.me'
-      - '+.telegram.org'
 ############# DNS.list
 # Adguard DNS
       - '+.adguard-dns.com'
@@ -759,179 +296,16 @@ dns:
       - '+.rabbitdns.org'
 # Switch Public DNS
       - '+.switch.ch'
-############# GamingPlatform.list
-# 反作弊平台
-# EAC
-      - '+.easy.ac'
-      - '+.eac-cdn.com'
-# BattlEye
-      - '+.battleye.com'
-# Bethesda 贝塞斯达
-      - '+.beth.games'
-      - '+.bethesda.net'
-      - '+.bethesdagamestudios.com'
-      - '+.bethsoft.com'
-# Blizzard
-      - '+.battle.net'
-      - '+.battlenet.com'
-      - '+.blizzard.com'
-# Discord
-      - '+.discord.co'
-      - '+.discord.com'
-      - '+.discord.gg'
-      - '+.discord.media'
-      - '+.discordapp.com'
-      - '+.discordapp.net'
-# EA游戏平台 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Origin.list
-      - '+.ea.com'
-      - '+.origin.com'
-# 聊天/好友服务
-      - '+.tnt-ea.com'
-# EPIC 虚幻游戏平台
-      - '+.epicgames.com'
-      - '+.epicgames.dev'
-      - '+.helpshift.com'
-      - '+.paragon.com'
-      - '+.unrealengine.com'
-# GOG游戏平台
-      - '+.gog.com'
-      - '+.gog-statics.com'
-      - '+.gog.qtlglb.com'
-# Hitman
-      - '+.ioi.dk'
-      - '+.hitman.io'
-# Sony https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list
-      - '+.playstation.com'
-      - '+.playstationnetwork.com'
-      - '+.sony.com'
-      - '+.sonyentertainmentnetwork.com'
-      - '+.playstation.net'
-# Steam 游戏平台 https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Steam.list https://steamcommunity.com/discussions/forum/1/154644349172660302/
-      - '+.steam-api.com'
-      - '+.steam-chat.com'
-      - '+.steamcommunity.com'
-      - '+.steamgames.com'
-      - '+.steampowered.com'
-      - '+.steamstatic.com'
-      - '+.steamusercontent.com'
-      - '+.valvesoftware.com'
-# Steam定位
-      - 'ext1-hkg1.steamserver.net'
-      - 'ext2-hkg1.steamserver.net'
-      - 'ext3-hkg1.steamserver.net'
-      - 'ext4-hkg1.steamserver.net'
-      - 'ext5-hkg1.steamserver.net'
-      - 'ext6-hkg1.steamserver.net'
-      - 'ext7-hkg1.steamserver.net'
-      - 'ext1-tyo3.steamserver.net'
-      - 'ext2-tyo3.steamserver.net'
-      - 'ext3-tyo3.steamserver.net'
-      - 'ext4-tyo3.steamserver.net'
-      - 'ext1-sgp1.steamserver.net'
-      - 'ext2-sgp1.steamserver.net'
-      - 'ext3-sgp1.steamserver.net'
-      - 'ext4-sgp1.steamserver.net'
-      - 'ext1-lax1.steamserver.net'
-      - 'ext2-lax1.steamserver.net'
-# Nintendo 任天堂 https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Nintendo.list
-      - '+.nintendo.co.jp'
-      - '+.nintendo.com'
-      - '+.nintendo.net'
-      - '+.nintendowifi.net'
-# R星游戏
-      - '+.rockstargames.com'
-# Ubisoft
-      - '+.ubisoft.com'
-      - '+.uplay.com'
-      - '+.ubi.com'
-      - '+.ubi.li'
-# Xbox https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Xbox.list
-      - '+.xbox.com'
-      - '+.xboxab.com'
-      - '+.xboxab.net'
-      - '+.xboxlive.com'
-      - '+.xboxservice.com'
-      - '+.xboxservices.com'
-      - '+.gamepass.com'
-# Valorant
-      - '+.playvalorant.com'
-############# MediaStream.list
-# SoundCloud https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SoundCloud.list
-      - '+.p-cdn.us'
-      - '+.sndcdn.com'
-      - '+.soundcloud.com'
-# Spotify https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list
-      - '+.pscdn.co'
-      - '+.scdn.co'
-      - '+.spoti.fi'
-      - '+.spotify.com'
-      - '+.spotifycdn.com'
-      - '+.spotifycdn.net'
-# Netflix https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list
-      - '+.netflix.com.edgesuite.net'
-      - '+.fast.com'
-      - '+.netflix.com'
-      - '+.netflix.net'
-      - '+.netflixdnstest0.com'
-      - '+.netflixdnstest1.com'
-      - '+.netflixdnstest2.com'
-      - '+.netflixdnstest3.com'
-      - '+.netflixdnstest4.com'
-      - '+.netflixdnstest5.com'
-      - '+.netflixdnstest6.com'
-      - '+.netflixdnstest7.com'
-      - '+.netflixdnstest8.com'
-      - '+.netflixdnstest9.com'
-      - '+.nflxext.com'
-      - '+.nflximg.com'
-      - '+.nflximg.net'
-      - '+.nflxso.net'
-      - '+.nflxvideo.net'
-# Twitch
-      - '+.ext-twitch.tv'
-      - '+.jtvnw.net'
-      - '+.ttvnw.net'
-      - '+.twitch.tv'
-      - '+.twitchcdn.net'
-# TikTok https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list
-      - 'lf16-effectcdn.byteeffecttos-g.com'
-      - 'lf16-pkgcdn.pitaya-clientai.com'
-      - 'p16-tiktokcdn-com.akamaized.net'
-      - 'trae-api-sg.mchost.guru'
-      - '+.byteintlapi.com'
-      - '+.byteoversea.com'
-      - '+.ibytedtos.com'
-      - '+.ibyteimg.com'
-      - '+.ipstatp.com'
-      - '+.marscode.com'
-      - '+.muscdn.com'
-      - '+.musical.ly'
-      - '+.sgpstatp.com'
-      - '+.tik-tokapi.com'
-      - '+.tiktok.com'
-      - '+.tiktokcdn-us.com'
-      - '+.tiktokcdn.com'
-      - '+.tiktokv.com'
-      - '+.tiktokv.us'
-      - '+.trae.ai'
-      - '+.ttwebview.com'
-      - '+.ttwstatic.com'
-############# Pay.list
-# Stripe
-      - '+.bbpos.com'
-      - '+.stripe-point-of-sale-us-west-2.s3.us-west-2.amazonaws.com'
-      - '+.link.com'
-      - '+.stripe-terminal-local-reader.net'
-      - '+.stripe.com'
-      - '+.stripe.dev'
-      - '+.stripe.events'
-      - '+.stripe.global'
-      - '+.stripe.network'
-      - '+.stripeassets.com'
-      - '+.stripecdn.com'
-# Xsolla
-      - '+.xsolla.com'
-      - '+.xsolla.net'
+############# NetworkTest.list
+# ITDOG
+      - '+.itdog.plus'
+      - '+.lvhai.org'
+# IPPure
+      - '+.ippure.com'
+# ip.skk.moe Made by Sukka
+      - 'ip.api.skk.moe'
+# WhatIsMyIPAddress
+      - 'whatismyipaddress.com'
   nameserver-policy:
     '+.msftconnecttest.com':
       - https://doh.360.cn/dns-query

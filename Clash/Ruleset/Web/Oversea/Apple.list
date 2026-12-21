@@ -1,43 +1,18 @@
 ## === Apple ===
-# 同步 Fallback-filter
 
 ## 规则编写示例
-## 排序在上的规则优先生效
-## PROCESS-NAME,curl #匹配本机进程
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
 ## DOMAIN-KEYWORD,google #匹配域名关键字
 ## DOMAIN,google.com #匹配域名
 ## IP-CIDR,127.0.0.0/8 #匹配数据目标IP，同时解析对应域名
 ## IP-CIDR,223.5.5.5/32,no-resolve #匹配数据目标IP，不解析域名
-## SRC-IP-CIDR,192.168.1.201/32 #匹配数据发起IP
-## DST-PORT,80 #匹配数据目标端口
-## SRC-PORT,7777 #匹配数据源端口
+## GEOSITE,XXX #使用GEOSITE数据库
+## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-# Apple
-DOMAIN-SUFFIX,apple
-DOMAIN-SUFFIX,aaplimg.com
-DOMAIN-SUFFIX,apple-cloudkit.com
-DOMAIN-SUFFIX,apple-dns.net
-DOMAIN-SUFFIX,apple-livephotoskit.com
-DOMAIN-SUFFIX,apple-mapkit.com
-DOMAIN-SUFFIX,apple.co
-DOMAIN-SUFFIX,apple.com
-DOMAIN-SUFFIX,apple.news
-DOMAIN-SUFFIX,appstore.com
-DOMAIN-SUFFIX,apzones.com
-# DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,icloud-content.com
-DOMAIN-SUFFIX,icloud.com
-DOMAIN-SUFFIX,itunes.com
-DOMAIN-SUFFIX,me.com
-DOMAIN-SUFFIX,mzstatic.com
+GEOSITE,apple
 
-# IP 地址
-############################################
-#            2026 年 04 月 22 日           #
-############################################
-#  https://support.apple.com/zh-cn/101555  #
-############################################
+# 2026 年 04 月 22 日
+# https://support.apple.com/zh-cn/101555
 IP-CIDR,17.0.0.0/8,no-resolve
 IP-CIDR6,2403:300::/32,no-resolve
 IP-CIDR6,2620:149::/32,no-resolve
