@@ -12,79 +12,11 @@
 # GEOSITE 去广告规则
 GEOSITE,category-ads
 
-# 阿里
-DOMAIN,amdc.m.taobao.com
-DOMAIN-SUFFIX,log.aliyuncs.com
-# 阿里统计
-DOMAIN,h-adashx.ut.taobao.com
-
 # 屏蔽百度APP
 DOMAIN,boxer.baidu.com
 
 # 滴滴出行
 DOMAIN,gwp.xiaojukeji.com
-
-# 百度
-DOMAIN,als.baidu.com
-DOMAIN,afd.baidu.com
-DOMAIN,cpro.baidu.com
-DOMAIN,fclick.baidu.com
-DOMAIN,fclog.baidu.com
-DOMAIN,hm.baidu.com
-DOMAIN,hmma.baidu.com
-DOMAIN,miao.baidu.com
-DOMAIN,nsclick.baidu.com
-DOMAIN,tcbox.baidu.com
-DOMAIN,pimlog.baidu.com
-DOMAIN,ug.baidu.com
-
-# 腾讯
-DOMAIN-SUFFIX,beacon.qq.com
-DOMAIN-SUFFIX,btrace.qq.com
-DOMAIN-SUFFIX,mtrace.qq.com
-DOMAIN-SUFFIX,bugly.qq.com
-DOMAIN-SUFFIX,trace.qq.com
-DOMAIN-SUFFIX,gdt.qq.com
-DOMAIN-SUFFIX,rqd.qq.com
-DOMAIN-SUFFIX,e.qq.com
-# P2P
-DOMAIN-SUFFIX,p2p.qq.com
-DOMAIN-SUFFIX,p2ptun.qq.com
-DOMAIN-SUFFIX,p.tencentmusic.com
-
-# 站点统计
-DOMAIN-SUFFIX,ad-survey.com
-DOMAIN-SUFFIX,cnzz.net
-DOMAIN-SUFFIX,cnzz.com
-DOMAIN-SUFFIX,miaozhen.com
-DOMAIN-SUFFIX,sensorsdata.cn
-DOMAIN-SUFFIX,umsns.com
-
-# Google
-DOMAIN-SUFFIX,app-measurement.com
-DOMAIN-SUFFIX,app-analytics-services.com
-DOMAIN-SUFFIX,ads.google.com
-DOMAIN-SUFFIX,adservice.google.com
-DOMAIN-SUFFIX,analytics.google.com
-DOMAIN-SUFFIX,doubleclick.com
-DOMAIN-SUFFIX,doubleclick.net
-DOMAIN-SUFFIX,google-analytics.com
-DOMAIN-SUFFIX,googleadservices.com
-DOMAIN-SUFFIX,googlecommerce.com
-DOMAIN-SUFFIX,googlesyndication.com
-DOMAIN-SUFFIX,googletagmanager.com
-DOMAIN-SUFFIX,googletagservices.com
-DOMAIN-SUFFIX,mobileads.google.com
-
-# 国外统计网站
-DOMAIN-SUFFIX,abtasty.com
-DOMAIN-SUFFIX,amplitude.com
-DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,cloudflareinsights.com
-DOMAIN-SUFFIX,mixpanel.com
-
-# 12306广告平台
-DOMAIN,ad.12306.cn
 
 # 广告平台
 DOMAIN-SUFFIX,rayjump.com

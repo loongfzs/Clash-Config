@@ -132,19 +132,8 @@ DOMAIN-SUFFIX,newsapp01.com
 DOMAIN-SUFFIX,ttnea.com
 DOMAIN-SUFFIX,xiaoyiads.com
 
-# 安天移动
-DOMAIN-SUFFIX,avlinsight.com
-DOMAIN-SUFFIX,avlsec.com
-DOMAIN-SUFFIX,avlyun.cn
-DOMAIN-SUFFIX,avlyun.com
-DOMAIN-SUFFIX,avlyun.net
-DOMAIN-SUFFIX,avlyun.org
-
 # APP去广告
 # 屏蔽长虹电视开机广告
-DOMAIN-SUFFIX,huan.tv
-DOMAIN-SUFFIX,chiq-cloud.com
-# -
 DOMAIN,pay.sboot.cn
 DOMAIN,scs.openspeech.cn
 DOMAIN,sdkauth.hpplay.cn
@@ -155,11 +144,3 @@ DOMAIN,rp.hpplay.cn
 DOMAIN,tvapp.hpplay.cn
 DOMAIN,t002.ottcn.com
 DOMAIN,smart-tv.cn
-
-# 阿里
-DOMAIN-SUFFIX,pcs-sdk-server.alibaba.com
-# 优酷 https://github.com/Fndroid/clash_for_windows_pkg/issues/3823
-DOMAIN,pcapp-data-collect.youku.com
-
-# 微软
-DOMAIN,c.msn.com
