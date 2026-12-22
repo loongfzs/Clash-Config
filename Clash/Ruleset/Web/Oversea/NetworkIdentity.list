@@ -1,4 +1,4 @@
-## === 网络检测 ===
+## === 网络身份检测 ===
 
 ## 规则编写示例
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
@@ -21,3 +21,13 @@ DOMAIN,ip.api.skk.moe
 
 # WhatIsMyIPAddress
 DOMAIN-SUFFIX,whatismyipaddress.com
+
+# 风控识别
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,ghost.io
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
+DOMAIN-SUFFIX,usefathom.com
