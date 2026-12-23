@@ -9,6 +9,9 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
+# 
+GEOSITE,category-doh
+
 # Adguard DNS
 DOMAIN-SUFFIX,adguard-dns.com
 IP-CIDR,94.140.14.14/32,no-resolve

@@ -80,8 +80,6 @@ DOMAIN-SUFFIX,quantumult.app
 DOMAIN-SUFFIX,revenuecat.com
 
 ### GeoIP
-GEOIP,cloudflare,no-resolve
-GEOIP,cloudfront,no-resolve
 GEOIP,facebook,no-resolve
 GEOIP,fastly,no-resolve
 GEOIP,google,no-resolve
