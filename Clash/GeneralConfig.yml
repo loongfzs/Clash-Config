@@ -144,6 +144,7 @@ dns:
       - gfw
       - category-ai-!cn
       - apple
+      - apple-intelligence
       - amazon@!cn
       - amd@!cn
       - asus@!cn
