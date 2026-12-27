@@ -9,11 +9,5 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-# 谷歌中国
-DOMAIN-SUFFIX,gstatic.cn
-DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,google.cn
-DOMAIN-SUFFIX,xn--ngstr-lra8j.com
-
-# 微软中国
-DOMAIN-SUFFIX,msn.cn
+# 占位符
+DOMAIN-SUFFIX,ix97kdmszxf22xg3ypgyds.com

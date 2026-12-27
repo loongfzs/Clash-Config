@@ -147,9 +147,7 @@ dns:
       - amazon@!cn
       - amd@!cn
       - asus@!cn
-      - google
       - kakao
-      - microsoft
       - mozilla
       - nvidia
       - spaceship
@@ -176,14 +174,14 @@ dns:
       - category-web-archive
       - geolocation-!cn
       - category-communication
-      - category-game-platforms-download
       - category-games-!cn
       - sony
+      - google
       - category-entertainment
+      - microsoft
       - category-speedtest@!cn
       - category-cryptocurrency
       - category-finance
-      - youtube
     ipcidr:
       # https://en.wikipedia.org/wiki/Reserved_IP_addresses
       - ::/128
@@ -211,11 +209,6 @@ dns:
 # 微软中国
       - '+.msn.cn'
 ############# Common.list
-# BrowserLeaks
-      - '+.browserleaks.com'
-      - '+.browserleaks.io'
-      - '+.browserleaks.net'
-      - '+.browserleaks.org'
 # 毒奶
       - '+.limbopro.com'
 # 名字生成器
@@ -233,70 +226,12 @@ dns:
       - '+.quantumult.app'
 # RevenueCat
       - '+.revenuecat.com'
-############# DNS.list
-# Adguard DNS
-      - '+.adguard-dns.com'
-# Cisco OpenDNS
-      - '+.opendns.com'
-# Cloudflare DNS
-      - 'one.one.one.one'
-# DNS.SB
-      - '+.doh.sb'
-      - '+.dns.sb'
-# Google Public DNS
-# Hurricane Electric Public Recursor
-      - '+.he.net'
-# Quad9 DNS
-      - '+.quad9.net'
-# NextDNS
-      - '+.nextdns.io'
-# CleanBrowsing
-      - '+.cleanbrowsing.org'
-# SurfsharkDNS
-      - '+.surfsharkdns.com'
-# WikimediaDNS
-      - '+.wikimedia-dns.org'
-# BebasDNS by BebasID
-      - '+.bebasid.com'
-# Caliph DNS
-      - '+.caliph.dev'
-# CERT-EE
-      - '+.cert.ee'
-# CIRA Canadian Shield
-      - '+.cira.ca'
-# Control D
-      - '+.controld.com'
-# CZ.NIC ODVR
-      - '+.nic.cz'
-# DeCloud Us
-      - '+.decloudus.com'
-# Digitale Gesellschaft
-      - '+.digitale-gesellschaft.ch'
-# DNS4EU
-      - '+.joindns4.eu'
-# DNS for Family
-      - '+.dnsforfamily.com'
-# DNS Forge
-      - '+.dnsforge.de'
-# DNSGuard
-      - '+.dnsguard.pub'
-# HaGeZi
-      - '+.hagezi.org'
-# Jupitr DNS
-      - '+.jupitrdns.com'
-# Libre DNS
-      - '+.libredns.gr'
-# Marbled Fennec
-      - '+.marbledfennec.net'
-# NWPS.fi
-      - '+.nwps.fi'
-# OpenBLD.net
-      - '+.openbld.net'
-# RabbitDNS
-      - '+.rabbitdns.org'
-# Switch Public DNS
-      - '+.switch.ch'
-############# NetworkTest.list
+############# NetworkIdentity.list
+# BrowserLeaks
+      - '+.browserleaks.com'
+      - '+.browserleaks.io'
+      - '+.browserleaks.net'
+      - '+.browserleaks.org'
 # ITDOG
       - '+.itdog.plus'
       - '+.lvhai.org'

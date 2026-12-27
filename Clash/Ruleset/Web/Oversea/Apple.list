@@ -10,6 +10,7 @@
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
 GEOSITE,apple
+GEOSITE,apple-intelligence
 
 # 2026 年 04 月 22 日
 # https://support.apple.com/zh-cn/101555

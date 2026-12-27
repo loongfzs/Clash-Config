@@ -1,4 +1,4 @@
-## === YouTube ===
+## === 微软 ===
 
 ## 规则编写示例
 ## DOMAIN-SUFFIX,google.com #匹配域名后缀
@@ -9,4 +9,5 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-GEOSITE,youtube
+### 互联网公司
+GEOSITE,microsoft

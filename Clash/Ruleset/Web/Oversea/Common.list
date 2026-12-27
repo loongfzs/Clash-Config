@@ -13,9 +13,7 @@
 GEOSITE,amazon@!cn
 GEOSITE,amd@!cn
 GEOSITE,asus@!cn
-GEOSITE,google
 GEOSITE,kakao
-GEOSITE,microsoft
 GEOSITE,mozilla
 GEOSITE,nvidia
 GEOSITE,spaceship
@@ -47,12 +45,6 @@ GEOSITE,category-social-media-!cn
 GEOSITE,category-vpnservices
 GEOSITE,category-web-archive
 GEOSITE,geolocation-!cn
-
-# BrowserLeaks
-DOMAIN-SUFFIX,browserleaks.com
-DOMAIN-SUFFIX,browserleaks.io
-DOMAIN-SUFFIX,browserleaks.net
-DOMAIN-SUFFIX,browserleaks.org
 
 # 毒奶
 DOMAIN-SUFFIX,limbopro.com

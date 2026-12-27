@@ -9,6 +9,12 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
+# BrowserLeaks
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,browserleaks.io
+DOMAIN-SUFFIX,browserleaks.net
+DOMAIN-SUFFIX,browserleaks.org
+
 # ITDOG
 DOMAIN-SUFFIX,itdog.plus
 DOMAIN-SUFFIX,lvhai.org
@@ -21,13 +27,3 @@ DOMAIN,ip.api.skk.moe
 
 # WhatIsMyIPAddress
 DOMAIN-SUFFIX,whatismyipaddress.com
-
-# 风控识别
-DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,challenges.cloudflare.com
-DOMAIN-SUFFIX,ghost.io
-DOMAIN-SUFFIX,hcaptcha.com
-DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,withpersona.com
-DOMAIN-SUFFIX,yoti.com
-DOMAIN-SUFFIX,usefathom.com
