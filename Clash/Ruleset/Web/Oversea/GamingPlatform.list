@@ -10,4 +10,5 @@
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
 GEOSITE,category-games-!cn
+GEOSITE,category-flight-simulator
 GEOSITE,sony

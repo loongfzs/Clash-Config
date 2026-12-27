@@ -9,41 +9,9 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-### 互联网公司
-GEOSITE,amazon@!cn
-GEOSITE,amd@!cn
-GEOSITE,asus@!cn
-GEOSITE,kakao
-GEOSITE,mozilla
-GEOSITE,nvidia
-GEOSITE,spaceship
-GEOSITE,yahoo
-
-### 功能网站
-# 词典
-GEOSITE,linguee
-# Tor
-GEOSITE,tor
-
 ### GEOSITE规则合集
-GEOSITE,category-browser-!cn
-GEOSITE,category-cdn-!cn
 GEOSITE,category-cn-expat
-GEOSITE,category-dev
-GEOSITE,category-ecommerce
 GEOSITE,category-emby
-GEOSITE,category-flight-simulator
-GEOSITE,category-forums
-GEOSITE,category-media
-GEOSITE,category-mobile-repair
-GEOSITE,category-netdisk-!cn
-GEOSITE,category-orgs
-GEOSITE,category-password-management
-GEOSITE,category-porn
-GEOSITE,category-scholar-!cn
-GEOSITE,category-social-media-!cn
-GEOSITE,category-vpnservices
-GEOSITE,category-web-archive
 GEOSITE,geolocation-!cn
 
 # 毒奶
@@ -70,10 +38,3 @@ DOMAIN-SUFFIX,quantumult.app
 
 # RevenueCat
 DOMAIN-SUFFIX,revenuecat.com
-
-### GeoIP
-GEOIP,facebook,no-resolve
-GEOIP,fastly,no-resolve
-GEOIP,google,no-resolve
-GEOIP,twitter,no-resolve
-GEOIP,tor,no-resolve

@@ -9,5 +9,5 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-### 互联网公司
 GEOSITE,google
+GEOIP,google,no-resolve

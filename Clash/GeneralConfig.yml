@@ -145,37 +145,12 @@ dns:
       - category-ai-!cn
       - apple
       - apple-intelligence
-      - amazon@!cn
-      - amd@!cn
-      - asus@!cn
-      - kakao
-      - mozilla
-      - nvidia
-      - spaceship
-      - yahoo
-      - linguee
-      - tor
-      - category-browser-!cn
-      - category-cdn-!cn
       - category-cn-expat
-      - category-dev
-      - category-ecommerce
       - category-emby
-      - category-flight-simulator
-      - category-forums
-      - category-media
-      - category-mobile-repair
-      - category-netdisk-!cn
-      - category-orgs
-      - category-password-management
-      - category-porn
-      - category-scholar-!cn
-      - category-social-media-!cn
-      - category-vpnservices
-      - category-web-archive
       - geolocation-!cn
       - category-communication
       - category-games-!cn
+      - category-flight-simulator
       - sony
       - google
       - category-entertainment
@@ -200,15 +175,8 @@ dns:
       - 240.0.0.0/3
       - 255.255.255.255/32
     domain:
-      # 一定要对齐，不然会出BUG
-      # 复制到Windows记事本时，前方打4个空格
-############# Proxy.list
-# 谷歌中国
-      - '+.gstatic.cn'
-      - '+.googleapis.cn'
-      - '+.google.cn'
-# 微软中国
-      - '+.msn.cn'
+# 一定要对齐，不然会出BUG
+# 复制到Windows记事本时，前方打4个空格
 ############# Common.list
 # 毒奶
       - '+.limbopro.com'
