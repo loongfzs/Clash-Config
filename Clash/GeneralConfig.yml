@@ -94,7 +94,7 @@ hosts:
     - '127.0.0.1'
 dns:
   enable: true
-  prefer-h3: true
+  prefer-h3: false
   cache-algorithm: arc
   listen: 127.0.0.1:7874
   ipv6: true

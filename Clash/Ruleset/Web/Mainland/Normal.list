@@ -66,28 +66,3 @@ DOMAIN-SUFFIX,zhusiot.com
 
 # 中原银行
 DOMAIN-SUFFIX,zyebank.com
-
-# 门户网站
-# Microsoft NCSI
-# https://learn.microsoft.com/en-US/troubleshoot/windows-client/networking/internet-explorer-edge-open-connect-corporate-public-network
-DOMAIN-SUFFIX,msftncsi.com
-DOMAIN-SUFFIX,msftconnecttest.com
-
-# ASN 规则
-# 中国电信
-IP-ASN,4134,no-resolve
-# 中国联通
-IP-ASN,4837,no-resolve
-IP-ASN,4808,no-resolve
-IP-ASN,17621,no-resolve
-IP-ASN,17622,no-resolve
-IP-ASN,17623,no-resolve
-IP-ASN,17816,no-resolve
-# 中国移动
-IP-ASN,9808,no-resolve
-IP-ASN,140105,no-resolve
-IP-ASN,24444,no-resolve
-IP-ASN,24445,no-resolve
-
-# 兜底规则
-GEOIP,CN

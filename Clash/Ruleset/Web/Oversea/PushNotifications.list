@@ -27,5 +27,5 @@ IP-CIDR6,2a01:b740:a42::/48,no-resolve
 # APN/XMPP 
 # https://support.apple.com/zh-cn/102266
 # https://support.apple.com/zh-cn/HT202944
-DST-PORT,2197
-DST-PORT,5223
+# DST-PORT,2197
+# DST-PORT,5223
