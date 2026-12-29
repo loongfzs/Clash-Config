@@ -66,3 +66,6 @@ DOMAIN-SUFFIX,zhusiot.com
 
 # 中原银行
 DOMAIN-SUFFIX,zyebank.com
+
+# 兜底规则 ！请勿随意修改
+GEOIP,CN

@@ -210,11 +210,15 @@ dns:
 # WhatIsMyIPAddress
       - 'whatismyipaddress.com'
   nameserver-policy:
+    '+.msftncsi.com':
+      - https://doh.360.cn/dns-query
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
     '+.msftconnecttest.com':
       - https://doh.360.cn/dns-query
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
-    '+.msftncsi.com':
+    'geosite:category-game-platforms-download@cn':
       - https://doh.360.cn/dns-query
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
