@@ -9,4 +9,4 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-GEOSITE,category-game-platforms-download@!cn
+GEOSITE,category-game-platforms-download

@@ -9,5 +9,5 @@
 ## GEOSITE,XXX #使用GEOSITE数据库
 ## 完整示例请看 https://wiki.metacubex.one/config/rules/
 
-# 占位符
-DOMAIN-SUFFIX,ix97kdmszxf22xg3ypgyds.com
+# 实际版本检测
+DOMAIN-SUFFIX,20261229V681.com

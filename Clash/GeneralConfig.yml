@@ -155,7 +155,6 @@ dns:
       - google
       - category-entertainment
       - microsoft
-      - category-speedtest@!cn
       - category-cryptocurrency
       - category-finance
     ipcidr:
