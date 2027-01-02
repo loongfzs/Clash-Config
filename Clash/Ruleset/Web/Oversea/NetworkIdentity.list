@@ -15,6 +15,10 @@ DOMAIN-SUFFIX,browserleaks.io
 DOMAIN-SUFFIX,browserleaks.net
 DOMAIN-SUFFIX,browserleaks.org
 
+# CleanIP
+DOMAIN-SUFFIX,cleanip.io
+DOMAIN-SUFFIX,cleanipcdn.com
+
 # ITDOG
 DOMAIN-SUFFIX,itdog.plus
 DOMAIN-SUFFIX,lvhai.org

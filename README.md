@@ -6,5 +6,5 @@ Pure self-use rules!
 
 #### 你好，第 ![Loongfzs](https://count.getloli.com/@loongfzs?name=loongfzs&theme=sketch-2&padding=7&offset=0&align=center&scale=1&pixelated=1&darkmode=auto) 位访问者！
 
-【最近更新：2026年12月31日】
-【版本 V1.0.2】
+【最近更新：2027年1月2日】
+【版本 V1.1.0】
